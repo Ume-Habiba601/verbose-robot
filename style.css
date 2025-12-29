@@ -1,0 +1,93 @@
+body{
+    background-color: #1A172B;
+    background-repeat: no-repeat;
+    height: 700px;
+}
+.navbar{
+    color: aliceblue;
+    font-size: 10px;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-top: -80px;
+}
+#logo{
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 20px;
+    margin-left: 95px;
+    margin-top: 50px;
+    cursor: pointer;
+    }
+
+ul{
+    display: flex;
+    list-style-type: none;
+    margin-left: 600px;
+}
+.join{
+    border: 2px solid whitesmoke;
+    background-color: transparent;
+    border-radius:  20px;
+    margin-left: 300px;
+padding: 20px 22px;
+}
+.join:hover{
+    background-color: #2D7FF9;
+}
+li{
+    padding: 20px;
+}
+h1{
+    margin-top: 150px;
+    margin-left: 100px;
+    color: whitesmoke;
+    font-size: 60px;
+}
+b{
+    color: #2D7FF9;
+    
+}
+img{
+margin-left: 800px;
+margin-top: -400px;
+}
+p{
+    margin-left: 100px;
+    color: rgb(236, 227, 227);
+    font-family: "Alumni Sans Pinstripe";
+}
+#button{
+    border: none;
+    margin-left: 100px;
+    font-size: 10px;
+    color: aliceblue;
+    
+}
+.start{
+    color: aliceblue;
+    background-color: #2D7FF9;
+    border-radius: 15px;
+    font-size: 15px;
+    padding: 10px;
+    cursor: cell;
+}
+.start:hover{
+    background-color: #1c0889;
+}
+h2{
+    font-size: 50px;
+    margin-top: -20px;
+    color: azure;
+}
+h6{
+    margin-top: -10px;
+    font-size:10px;
+    color: aliceblue;
+}
+.color{
+    color: #2D7FF9;
+    font-size: 20px;
+    }
+
+.para{
+    font-family:  Arial, Helvetica, sans-serif;
+    margin-bottom: 10px;
+}
